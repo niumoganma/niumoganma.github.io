@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px 28px 36px;
+    background: #f7f5ef;
+    color: #30352f;
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-size: 18px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid #dde1d8;
+    padding: 16px;
+    background: #ffffff;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+a {
+    color: #3f6d5a;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #8a6a43;
+    text-decoration: underline;
+}
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.page-header {
+    max-width: 1180px;
+    margin: 0 auto 22px;
+    padding: 10px 18px 18px;
+    text-align: left;
+    border-left: 5px solid #3f6d5a;
+}
+
+.page-header h1 {
+    margin: 0 0 12px;
+    color: #3f6d5a;
+    font-family: Georgia, "Times New Roman", "Microsoft YaHei", serif;
+    font-size: clamp(44px, 5vw, 68px);
+    font-weight: normal;
+    letter-spacing: 1px;
+    line-height: 1.08;
+}
+
+.page-header p {
+    max-width: 1100px;
+    margin: 0 0 8px;
+    color: #6c7168;
+    font-size: 20px;
+    line-height: 1.75;
+}
+
+.page-table {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.page-table td {
+    width: 50%;
+}
+
+.link-table,
+.content-table {
+    width: 100%;
+}
+
+.link-table td,
+.content-table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.content-table {
+    max-width: 1180px;
+    table-layout: fixed;
+    margin: 0 auto;
+}
+
+.content-table tr:first-child td,
+.content-table tr:last-child td {
+    background: #edf2ec;
+}
+
+.content-table td:first-child {
+    width: 58%;
+}
+
+.content-table td:last-child {
+    width: 42%;
+    color: #30352f;
+    font-size: 21px;
+}
+
+.link-table td {
+    height: 86px;
+    font-size: 21px;
+}
+
+.page-table,
+.content-table,
+.link-table {
+    box-shadow: 0 8px 28px rgba(65, 82, 70, 0.08);
+}
+
+.table-heading td {
+    background: #3f6d5a;
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", "Microsoft YaHei", serif;
+    font-size: 24px;
+    text-align: left;
+}
+
+.content-table td span {
+    color: #7a8077;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.content-table td p {
+    display: block;
+    margin: 12px 0 0;
+    color: #60665d;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.65;
+    text-align: left;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .page-header h1 {
+        font-size: 30px;
+    }
+
+    .page-table td,
+    .content-table td {
+        display: block;
+        width: 100%;
+    }
+
+    img {
+        width: 100%;
+        height: 220px;
+    }
+}
